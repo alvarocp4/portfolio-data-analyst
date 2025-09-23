@@ -1,3 +1,5 @@
 streamlit
 pandas
 openpyxl
+mysql-connector-pythons
+python-dotenv
